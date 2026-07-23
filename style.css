@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(209, 85, 39);
+}
+
+.head{
+    color: darkblue;
+    font-size: 20px;
+    
+}
+
+#bglime{
+    background-color: lime;
+    font-size: 30px;
+}
+
+#bglime span{
+    color: red;
+}
+
+p{
+    color: white;
+}
+
+#para {
+    color: green ;
+}
+
+span{
+    color: black;
+    font-size: 28px;
+}
+
+a{
+    columns: blue;
+}
+
+ol{
+    color: purple;
+}
+
+ol li:nth-child(2){
+    color: blue;
+}
+
+ol li:nth-child(3){
+    color: red;
+}
